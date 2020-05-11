@@ -12,7 +12,7 @@
     * *This functionality is currently under production within `nhgisxwalk`.*
 
 3. **Is there a pseudo-algorithm for the crosswalk generated in `nhgisxwalk`?**
-    * *Yes. See [here]().* (General Crosswalk Construction Framework) ***nothing here yet***
+    * *Yes. See the **General Crosswalk Construction Framework** [here](https://github.com/jGaboardi/nhgisxwalk/blob/master/resources/general-crosswalk-construction-framework.pdf).*
 
 4. **Still have a question?**
     * *Ask [here](https://forum.ipums.org/c/nhgis/26) in the IPUMS/NHGIS User Forum.*
