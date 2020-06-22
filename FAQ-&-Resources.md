@@ -8,8 +8,14 @@
     * *See [here](https://www.nhgis.org/research/citation).*
 
 2. #### Can I use NHGIS crosswalks for block group level data?
-    * *See [here](https://forum.ipums.org/t/can-i-use-nhgis-crosswalk-for-block-group-level-data/2750).*
-    * *This functionality is currently under production within `nhgisxwalk`.*
+    * *Yes, this functionality is currently available within `nhgisxwalk`.*
+    * *For the original idea see [here](https://forum.ipums.org/t/can-i-use-nhgis-crosswalk-for-block-group-level-data/2750).*
+
+2. #### Can I use NHGIS crosswalks for tract level data?
+    * *Yes, this functionality is currently available within `nhgisxwalk`.*
+
+2. #### Can I use NHGIS crosswalks for county level data?
+    * *Yes, this functionality is currently available within `nhgisxwalk`.*   
 
 3. #### Is there a pseudo-algorithm for the crosswalk generated in `nhgisxwalk`?
     * *Yes. See the **General Crosswalk Construction Framework** [here](https://github.com/jGaboardi/nhgisxwalk/blob/master/resources/general-crosswalk-construction-framework.pdf).*
