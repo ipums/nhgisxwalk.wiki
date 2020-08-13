@@ -27,10 +27,11 @@
         * ***1990***:
             * Navigate to the [NHGIS Data Finder](https://data2.nhgis.org/main#).
             * From **YEARS** select **1990** and then **Submit**.
-            * From **GEOGRAPHIC LEVELS** select **ALL** in the left panel and then **SHOW COMPOUND GEOGRAPHIC LEVELS** in the top right of the box.
-                * Scroll down to Block Groups and select the following ID structure/hierarchy:
-                    * (State--County--County Subdivision--Place/Remainder--Census Tract--Congressional District (1993-1995, 103rd Congress)--American Indian/Alaska Native Area/Remainder--Reservation/Trust Lands/Remainder--Alaska Native Regional Corporation/Remainder--Urbanized Area/Remainder--Urban/Rural)
-                * The NHGIS code for this data product is **598_103**.
+            * Click **SHOW COMPOUND GEOGRAPHIC LEVELS** in the top right of the box.
+                * Scroll down to Block Groups
+                * Select the `Block Group [1990 Partition]`, which exhibits the following ID structure/hierarchy:
+                    * (State--County--County Subdivision--Place/Remainder--Census Tract--Congressional District (1987-1993, 100th-102nd Congress)--American Indian/Alaska Native Area/Remainder--Reservation/Trust Lands/Remainder--Alaska Native Regional Corporation/Remainder--Urbanized Area/Remainder--Urban/Rural)
+                * The NHGIS code for this data product is **598_101**.
                 * Click **Submit**.
             * Select the desired data through **TOPICS** and **SELECT DATA**.
             * Click **CONTINUE** in the upper right two times.
@@ -38,8 +39,9 @@
         * ***2000***:
             * Navigate to the [NHGIS Data Finder](https://data2.nhgis.org/main#).
             * From **YEARS** select **2000** and then **Submit**.
-            * From **GEOGRAPHIC LEVELS** select **ALL** in the left panel and then **SHOW COMPOUND GEOGRAPHIC LEVELS** in the top right of the box.
-                * Scroll down to Block Groups and select the following ID structure/hierarchy:
+            * Click **SHOW COMPOUND GEOGRAPHIC LEVELS** in the top right of the box.
+                * Scroll down to Block Groups
+                * Select the `Block Group [2000 & 2010 Partition]`, which exhibits the following ID structure/hierarchy:
                     * (State--County--County Subdivision--Place/Remainder--Census Tract--Urban/Rural))
                 * The NHGIS code for this data product is **090**.
                 * Click **Submit**.
