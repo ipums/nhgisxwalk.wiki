@@ -49,7 +49,7 @@
             * Click **CONTINUE** in the upper right two times.
             * Select a geographic level from **GEOGRAPHIC EXTENTS (## of 51 SELECTED)** then **Submit**.
 4. #### How are the crosswalks sorted?
-    * *Crosswalks are sorted (see [`pandas.DataFrame.sort_values()`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.sort_values.html)) first by the source then target columns in ascending order with missing (`NaN`/`null`) values placed last. These parameters are defined for all sorts performed within `nhgisxwalk` with the [`sort_params`](https://github.com/jGaboardi/nhgisxwalk/blob/master/nhgisxwalk/geocrosswalk.py#L20) variable.*
+    * *Crosswalks are sorted (see [`pandas.DataFrame.sort_values()`](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.DataFrame.sort_values.html)) first by the source then target columns in ascending order with missing (`NaN`/`null`) values placed last. These parameters are defined for all sorts performed within `nhgisxwalk` with the [`SORT_PARAMS`](https://github.com/jGaboardi/nhgisxwalk/blob/master/nhgisxwalk/geocrosswalk.py#L20) variable.*
 
 4. #### Still have a question?
     * *Ask [here](https://forum.ipums.org/c/nhgis/26) in the IPUMS/NHGIS User Forum.*
