@@ -5,7 +5,7 @@
     * *See [here](https://www.nhgis.org/user-resources/geographic-crosswalks#download).*
 
 3. #### Is there a pseudo-algorithm for the crosswalk generated in `nhgisxwalk`?
-    * *Yes. See the **General Crosswalk Construction Framework** [here](https://github.com/jGaboardi/nhgisxwalk/blob/master/resources/general-crosswalk-construction-framework.pdf).*
+    * *Yes. See the **General Crosswalk Construction Framework** [here](https://github.com/jGaboardi/nhgisxwalk/tree/master/resources/frameworks/general-crosswalk-construction-framework.pdf).*
 
 1. #### How can I cite the base geographic crosswalks?
     * *See [here](https://www.nhgis.org/research/citation).*
