@@ -1,3 +1,3 @@
 # Welcome to the `nhgisxwalk` wiki!
 
-* [Frequently Asked Questions](https://github.com/jGaboardi/nhgisxwalk/wiki/FAQ-&-Resources)
+* [Frequently Asked Questions](https://github.com/ipums/nhgisxwalk/wiki/FAQ-&-Resources)
